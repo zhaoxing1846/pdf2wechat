@@ -1,0 +1,6 @@
+# PDF2WeChat 依赖
+openai>=1.0.0          # 大模型 API 客户端（兼容 OpenAI 格式）
+requests>=2.28.0       # HTTP 请求
+python-dotenv>=1.0.0   # .env 文件读取
+Pillow>=9.0.0          # 图片处理
+markdown>=3.4.0        # Markdown → HTML 转换
